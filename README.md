@@ -16,6 +16,7 @@ The live demo runs in demo mode, where enhancement is simulated in the browser.
 | --- | --- | --- |
 | Chiemerie Orizu | UI/UX Designer | [@ESKAY123](https://github.com/ESKAY123) |
 | Rowdha Maalim | Frontend Developer | — |
+| Philip Emmanuel | Backend Developer | [@20226834-sys](https://github.com/20226834-sys) |
 | Daniel Okotcha | Documentation and Project Lead | [@20255416-lab](https://github.com/20255416-lab) |
 | Ethelbert Cynthia Chinecherem | Testing and Quality Assurance Specialist | [@20244308-zar](https://github.com/20244308-zar) |
-| Uchenna Francis | Developer | [@uchennafrancis](https://github.com/uchennafrancis) |
+| Uchenna Francis | Project Manager | [@uchennafrancis](https://github.com/uchennafrancis) |
