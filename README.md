@@ -1,6 +1,6 @@
 # Picify AI (AII020 school project)
 
-**Live demo:** https://uchennafrancis.github.io/pacify_aii020_schProject/
+**Live demo:** https://uchennafrancis.github.io/picify_aii020_schProject/
 
 The live demo runs in demo mode, where enhancement is simulated in the browser.
 
