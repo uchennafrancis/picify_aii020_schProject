@@ -9,3 +9,13 @@ The live demo runs in demo mode, where enhancement is simulated in the browser.
 1. Install Node.js, then run `npm install`.
 2. Copy `.env.example` to `.env` and add your Replicate API token.
 3. Run `npm start` (or double-click `start.bat`), then open http://localhost:3000.
+
+## Team
+
+| Name | Role | GitHub |
+| --- | --- | --- |
+| Chiemerie Orizu | UI/UX Designer | [@ESKAY123](https://github.com/ESKAY123) |
+| Rowdha Maalim | Frontend Developer | — |
+| Daniel Okotcha | Documentation and Project Lead | [@20255416-lab](https://github.com/20255416-lab) |
+| Ethelbert Cynthia Chinecherem | Testing and Quality Assurance Specialist | [@20244308-zar](https://github.com/20244308-zar) |
+| Uchenna Francis | Developer | [@uchennafrancis](https://github.com/uchennafrancis) |
